@@ -5,4 +5,4 @@ Juniper is GraphQL query implementation in Rust, provide most efficient and most
 
 For the interface to substrate part, most of code from substrate code base. Functionalists include get metadata, query storage, send transaction and subscription.
 
-![](https://raw.githubusercontent.com/wiki/juniuszhou/litentry-runtime/query_user.png)
+![](https://github.com/juniuszhou/litentry-runtime/raw/master/images-folder/query_user.png)

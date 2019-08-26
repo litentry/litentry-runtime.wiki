@@ -7,19 +7,25 @@ For the interface to substrate part, most of code from substrate code base. Func
 
 # api implemented.
 ## query user info via user id.
+
 [[images/query_user.png]]
 
 ## query identity via id.
+
 [[images/query_identity.png]]
 
 ## query token via id.
+
 [[images/query_token.png]]
 
 ## list all identity belongs to an address
+
 [[images/owned_identity.png]]
 
 ## list all tokens belongs to an address
+
 [[images/owned_token.png]]
 
 ## query token's details
+
 [[images/token_info.png]]

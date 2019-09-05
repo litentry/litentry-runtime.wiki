@@ -10,11 +10,11 @@ The main purpose of permission validation is：
 3. Should minimize the user workflow.
 
 A proposed workflow is like followings:
-1. The user downloads the token into his wallet.
+1. The user sync the tokens from parachain into his wallet.
 2. The user creates a [Universal Offline Signature](https://github.com/maciejhirsz/uos#introduction-step) with signer app for the token.
 3. The user generates a QR code and shows it on his phone, if the data is too big, it could be in frames.
 4. The validator receives the QR codes frames and combines and decode them into payload data and signature.
-5. The validator is a light client app, which is periodically synced with the substrate network. It will check if the permission belongs to a certain person and the data is the same as it in blockchain (e.g it has the same entry times).
+5. The validator should be a light client app, which is periodically synced with the substrate network. It will check if the permission belongs to a certain person and the data is the same as it in blockchain (e.g it has the same entry times).
 6. After the permission is proved, the validate could update the external data related to the permission if he has the write permission from the user.
 
 

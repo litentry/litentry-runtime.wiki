@@ -12,4 +12,8 @@ First run `./scripts/build.sh` to get the wasm binary.
 
 #### Runtime is not updated
 
-//TODO still checking
+Delete the `target` folder under node templates root, and run 
+
+```
+cargo build --release
+```

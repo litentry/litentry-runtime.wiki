@@ -16,4 +16,6 @@ Delete the `target` folder under node templates root, and run
 
 ```
 cargo build --release
+./target/release/litentry purge-chain --dev
+./target/release/litentry --dev
 ```

@@ -18,5 +18,5 @@ A proposed workflow is like followings:
 6. After the permission is proved, the validate could update the external data related to the permission if he has the write permission from the user.
 
 
-![work flow](https://raw.githubusercontent.com/litentry/litentry-web-app/master/docs/design.1.0.png)
+![work flow](https://raw.githubusercontent.com/litentry/litentry-web-app-yew/master/docs/design.1.0.png)
 
